@@ -22,10 +22,11 @@ MANIFEST
 .pytest_cache/
 .coverage
 htmlcov/
-.vscode/
 .idea/
 *.swp
 *.swo
 *~
 .DS_Store
 uv.lock
+config.bat
+node_modules
