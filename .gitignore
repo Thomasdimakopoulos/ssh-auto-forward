@@ -28,5 +28,5 @@ htmlcov/
 *~
 .DS_Store
 uv.lock
-config.bat
 node_modules
+config.bat
