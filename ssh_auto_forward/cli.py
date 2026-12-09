@@ -122,8 +122,6 @@ Examples:
         # Dashboard mode - host is optional, will prompt if not provided
         from ssh_auto_forward.dashboard import run_dashboard
 
-import utils.transport
-import utils.session
         run_dashboard(
             host=args.host,
             ssh_config_path=args.config,
